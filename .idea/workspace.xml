@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fbc7867d-e4fc-4678-ad11-ff3275d2fb2a" name="Changes" comment="" />
+    <list default="true" id="fbc7867d-e4fc-4678-ad11-ff3275d2fb2a" name="Changes" comment="Update workspace settings" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -107,12 +107,36 @@
       <workItem from="1754295745555" duration="3391000" />
       <workItem from="1754299331749" duration="6075000" />
       <workItem from="1754307524719" duration="3981000" />
-      <workItem from="1754311799962" duration="619000" />
+      <workItem from="1754311799962" duration="920000" />
     </task>
+    <task id="LOCAL-00001" summary="Update workspace settings">
+      <option name="closed" value="true" />
+      <created>1754312738756</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754312738756</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Update workspace settings" />
+    <option name="LAST_COMMIT_MESSAGE" value="Update workspace settings" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/deep_learn_project$pt_augment.coverage" NAME="pt_augment Coverage Results" MODIFIED="1752576657485" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
