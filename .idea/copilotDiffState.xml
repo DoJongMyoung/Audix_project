@@ -21,6 +21,14 @@
             </PendingDiffInfo>
           </value>
         </entry>
+        <entry key="$PROJECT_DIR$/README.md">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/README.md" />
+              <option name="updatedContent" value="# Emergency Sound Detection System&#10;&#10;## Requirements&#10;&#10;- Python 3.8+&#10;- librosa&#10;- scikit-learn&#10;- tensorflow&#10;- tensorflow-hub (for YAMNet)&#10;- numpy&#10;- pandas&#10;&#10;## Installation&#10;&#10;```bash&#10;pip install -r requirements.txt&#10;```&#10;&#10;## Usage&#10;&#10;1. **Train models on your data**:&#10;   ```bash&#10;   python ml_emergency_detector.py&#10;   ```&#10;&#10;2. **Test with mixed audio**:&#10;   ```bash&#10;   python analyze_mixed_audio.py path/to/mixed_audio.wav&#10;   ```&#10;&#10;3. **Deploy optimized model**:&#10;   ```bash&#10;   python onnx_optimization.py&#10;   ```&#10;&#10;## License&#10;&#10;MIT License - see LICENSE file for details." />
+            </PendingDiffInfo>
+          </value>
+        </entry>
         <entry key="$PROJECT_DIR$/analyze_all_files.py">
           <value>
             <PendingDiffInfo>
