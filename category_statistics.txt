@@ -1,0 +1,49 @@
+================================================================================
+DETAILED CATEGORY STATISTICS
+================================================================================
+
+🔍 Factory Background (20 files):
+--------------------------------------------------
+   rms_energy          : Mean=   0.203, Std= 0.021, Range= 0.152- 0.230
+   dominant_freq       : Mean= 212.891, Std=166.607, Range=23.438-570.312
+   spectral_centroid   : Mean=2107.263, Std=176.163, Range=1826.685-2552.772
+   energy_sub_bass     : Mean=  19.010, Std= 3.123, Range=12.823-25.134
+   energy_bass         : Mean=  15.693, Std= 2.750, Range=10.061-21.510
+   onset_rate          : Mean=   3.860, Std= 1.213, Range= 1.600- 5.800
+
+🔍 Fire (5 files):
+--------------------------------------------------
+   rms_energy          : Mean=   0.009, Std= 0.003, Range= 0.003- 0.014
+   dominant_freq       : Mean= 137.500, Std=139.632, Range= 0.000-398.438
+   spectral_centroid   : Mean=2158.648, Std=1086.811, Range=531.474-3710.017
+   energy_sub_bass     : Mean=   0.547, Std= 0.357, Range= 0.030- 0.969
+   energy_bass         : Mean=   0.443, Std= 0.319, Range= 0.019- 0.817
+   onset_rate          : Mean=   5.240, Std= 1.708, Range= 3.200- 7.600
+
+🔍 Spark (6 files):
+--------------------------------------------------
+   rms_energy          : Mean=   0.035, Std= 0.050, Range= 0.006- 0.145
+   dominant_freq       : Mean=3388.021, Std=3185.801, Range= 7.812-7460.938
+   spectral_centroid   : Mean=3147.825, Std=971.944, Range=1564.986-4811.814
+   energy_sub_bass     : Mean=   0.465, Std= 0.676, Range= 0.002- 1.853
+   energy_bass         : Mean=   1.911, Std= 3.716, Range= 0.020-10.191
+   onset_rate          : Mean=   3.300, Std= 0.985, Range= 1.600- 4.600
+
+🔍 Gas Leak (4 files):
+--------------------------------------------------
+   rms_energy          : Mean=   0.041, Std= 0.049, Range= 0.005- 0.124
+   dominant_freq       : Mean= 957.031, Std=1559.768, Range= 0.000-3656.250
+   spectral_centroid   : Mean=3227.913, Std=485.465, Range=2496.878-3792.593
+   energy_sub_bass     : Mean=   0.911, Std= 0.658, Range= 0.450- 2.047
+   energy_bass         : Mean=   1.711, Std= 1.740, Range= 0.011- 4.003
+   onset_rate          : Mean=   1.450, Std= 1.108, Range= 0.400- 3.000
+
+🔍 Scream (7 files):
+--------------------------------------------------
+   rms_energy          : Mean=   0.181, Std= 0.061, Range= 0.091- 0.256
+   dominant_freq       : Mean=1241.071, Std=206.337, Range=875.000-1570.312
+   spectral_centroid   : Mean=1911.375, Std=416.115, Range=1307.008-2314.221
+   energy_sub_bass     : Mean=   0.248, Std= 0.262, Range= 0.019- 0.830
+   energy_bass         : Mean=   0.415, Std= 0.458, Range= 0.024- 1.370
+   onset_rate          : Mean=   1.485, Std= 0.700, Range= 0.290- 2.773
+

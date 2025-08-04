@@ -1,0 +1,60 @@
+================================================================================
+FACTORY vs EMERGENCY CATEGORIES SEPARABILITY
+================================================================================
+
+🏭 Factory vs Fire 🚨
+----------------------------------------
+Top 10 discriminative features:
+    1. rms_energy                - Separability: 10.048
+    2. mfcc_1_mean               - Separability: 9.786
+    3. energy_low_mid            - Separability: 8.119
+    4. mfcc_3_std                - Separability: 6.709
+    5. energy_mid                - Separability: 6.510
+    6. energy_sub_bass           - Separability: 6.496
+    7. energy_bass               - Separability: 6.093
+    8. mfcc_2_std                - Separability: 6.030
+    9. mfcc_1_std                - Separability: 5.215
+   10. energy_high               - Separability: 5.173
+
+🏭 Factory vs Spark 🚨
+----------------------------------------
+Top 10 discriminative features:
+    1. energy_low_mid            - Separability: 8.019
+    2. energy_sub_bass           - Separability: 6.633
+    3. energy_mid                - Separability: 6.225
+    4. mfcc_1_mean               - Separability: 6.088
+    5. rms_energy                - Separability: 5.688
+    6. energy_bass               - Separability: 4.629
+    7. energy_high               - Separability: 4.259
+    8. peak_amplitude            - Separability: 3.907
+    9. mfcc_1_std                - Separability: 3.712
+   10. energy_high_mid           - Separability: 3.712
+
+🏭 Factory vs Gas Leak 🚨
+----------------------------------------
+Top 10 discriminative features:
+    1. spectral_contrast_1       - Separability: 10.859
+    2. energy_low_mid            - Separability: 7.664
+    3. peak_amplitude            - Separability: 6.338
+    4. energy_sub_bass           - Separability: 6.214
+    5. rms_energy                - Separability: 6.074
+    6. mfcc_2_mean               - Separability: 6.023
+    7. energy_bass               - Separability: 5.306
+    8. mfcc_1_mean               - Separability: 5.169
+    9. spectral_centroid         - Separability: 4.616
+   10. mfcc_1_std                - Separability: 4.111
+
+🏭 Factory vs Scream 🚨
+----------------------------------------
+Top 10 discriminative features:
+    1. energy_sub_bass           - Separability: 6.884
+    2. energy_variability        - Separability: 6.734
+    3. spectral_bandwidth        - Separability: 6.463
+    4. energy_bass               - Separability: 6.346
+    5. energy_low_mid            - Separability: 6.291
+    6. mfcc_3_std                - Separability: 6.167
+    7. mfcc_1_mean               - Separability: 5.901
+    8. dominant_freq             - Separability: 5.810
+    9. mfcc_3_mean               - Separability: 5.600
+   10. mfcc_1_std                - Separability: 5.574
+
